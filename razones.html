@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>100 Razones | Nuestro Universo 💫</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@200;400;600&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #020206;
+      color: #f0faff;
+      font-family: 'Montserrat', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* --- TU IMAGEN DE FONDO --- */
+    .background-fixed {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -3;
+      background: url('fondo4.jpg') no-repeat center center;
+      background-size: cover;
+      filter: brightness(0.3) contrast(1.2);
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px 60px;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2rem, 8vw, 3.5rem);
+      letter-spacing: 10px;
+      text-transform: uppercase;
+      color: #99e6ff;
+      margin: 0;
+      text-shadow: 0 0 20px rgba(0, 180, 255, 0.6);
+    }
+
+    .reasons-container {
+      max-width: 900px;
+      margin: 0 auto 150px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .reason-box {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 15px;
+      padding: 20px 30px;
+      font-weight: 200;
+      font-size: 1rem;
+      line-height: 1.5;
+      transition: 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .reason-box:hover {
+      background: rgba(153, 230, 255, 0.1);
+      border-color: rgba(153, 230, 255, 0.4);
+      transform: scale(1.02);
+    }
+
+    .number {
+      color: #00d4ff;
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-size: 0.8rem;
+      min-width: 40px;
+    }
+
+    .back-home {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      transition: 0.3s;
+      z-index: 100;
+    }
+
+    .back-home:hover {
+      background: white;
+      color: black;
+      box-shadow: 0 0 20px white;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="background-fixed"></div>
+
+  <header>
+    <h1>100 Razones</h1>
+    <p style="opacity: 0.6; font-weight: 200; letter-spacing: 3px; margin-top: 15px;">Por las que eres mi universo entero</p>
+  </header>
+
+  <div class="reasons-container" id="reasons">
+    </div>
+
+  <a href="index.html" class="back-home">REGRESAR ←</a>
+
+  <script>
+    const reasonsList = [
+      "Porque desde marzo de 2025 mi vida tiene otro sentido.",
+      "Porque tomar la decisión de hablarte fue lo mejor que he hecho.",
+      "Por la forma en que me miras cuando crees que no me doy cuenta.",
+      "Porque eres mi alma gemela, sin dudas ni miedos.",
+      "Por cómo nos entendemos sin tener que decir ni una palabra.",
+      "Porque compartir el cine contigo es mil veces mejor que la película.",
+      "Por los días que pasamos simplemente durmiendo y siendo nosotros.",
+      "Porque comer a tu lado es mi momento favorito del día.",
+      "Por lo bien que se siente despertar sabiendo que estás ahí.",
+      "Porque me haces la persona más feliz del mundo incluso en los días malos.",
+      "Por tu manera de ser que me cautivó desde el primer segundo.",
+      "Porque eres la persona más hermosa que mis ojos han visto.",
+      "Por la valentía que tuvimos para superar el tiempo que no hablamos.",
+      "Porque ese espacio nos enseñó que no podemos estar lejos.",
+      "Por los nervios que sentí la primera vez que nos vimos.",
+      "Porque me encanta cómo nos organizamos para estar juntos.",
+      "Por la alegría infinita de poder dormir a tu lado en tu casa.",
+      "Porque nuestro primer 14 de febrero fue solo el comienzo.",
+      "Porque confío en ti más que en nadie en este mundo.",
+      "Por cómo me haces sentir seguro de lo que somos.",
+      "Porque me encanta que seas mi novia.",
+      "Por tu risa, que es mi música favorita.",
+      "Porque nunca me canso de escucharte hablar.",
+      "Por los planes que hacemos para el futuro.",
+      "Porque me apoyas en todo lo que decido hacer.",
+      "Por la paz que me das cuando me abrazas.",
+      "Porque nuestras pláticas nunca se sienten aburridas.",
+      "Porque me gusta cómo te ves cuando acabas de despertar.",
+      "Porque me haces querer ser una mejor versión de mí mismo.",
+      "Por cómo cuidas de nosotros.",
+      "Porque eres mi refugio en medio del caos.",
+      "Porque me encanta que compartamos tantos gustos.",
+      "Por la forma en que te emocionas por las cosas pequeñas.",
+      "Porque me haces reír como nadie más lo logra.",
+      "Porque respetas mis tiempos y mis espacios.",
+      "Porque me encanta presumirte con todo el mundo.",
+      "Porque eres mi mejor amiga y mi novia al mismo tiempo.",
+      "Por la confianza que nos tenemos.",
+      "Porque me haces sentir que todo es posible.",
+      "Por los suspiros que me sacas sin esforzarte.",
+      "Porque me encanta consentirte.",
+      "Por cómo nos complementamos en todo.",
+      "Porque no hay lugar en el mundo donde prefiera estar que no sea contigo.",
+      "Por tu paciencia conmigo.",
+      "Porque me encanta tu olor.",
+      "Porque eres auténtica y no finges ser nadie más.",
+      "Por la fuerza que tienes.",
+      "Porque me encanta nuestra rutina, por más simple que sea.",
+      "Porque me haces sentir especial cada día.",
+      "Porque eres mi cable a tierra.",
+      "Por cómo me cuidas cuando me siento mal.",
+      "Porque me encanta planeas cosas contigo.",
+      "Por lo mucho que hemos crecido desde aquel marzo.",
+      "Porque me encanta que seamos nosotros mismos sin filtros.",
+      "Por los besos que me das.",
+      "Porque me encanta tu voz por teléfono.",
+      "Porque me haces sentir que he encontrado mi lugar.",
+      "Por cómo me miras cuando te cuento algo importante.",
+      "Porque eres inteligente y me encanta escucharte pensar.",
+      "Por la complicidad que tenemos en las miradas.",
+      "Porque me encanta que seas tan tú.",
+      "Porque me das motivos para sonreír sin darte cuenta.",
+      "Porque eres mi prioridad.",
+      "Porque me encanta cómo te llevas conmigo.",
+      "Por la forma en que me das la mano.",
+      "Porque me encanta nuestra historia, con lo bueno y lo difícil.",
+      "Porque me haces sentir amado de verdad.",
+      "Por la forma en que me calmas cuando estoy estresado.",
+      "Porque eres la persona más valiosa de mi galaxia.",
+      "Porque me encanta soñar despierto contigo.",
+      "Por cómo me haces sentir que no me falta nada.",
+      "Porque eres mi motivación diaria.",
+      "Porque me encanta que compartamos hasta lo más sencillo.",
+      "Porque no cambiaría ni un segundo de lo que hemos vivido.",
+      "Porque me encanta que me dejes ser parte de tu vida.",
+      "Por tu ternura.",
+      "Porque eres mi persona favorita en todo el planeta.",
+      "Porque me encanta que seamos equipo.",
+      "Por los detalles que tienes conmigo.",
+      "Porque me encanta que siempre busquemos la forma de estar bien.",
+      "Porque eres única.",
+      "Porque me haces sentir vivo.",
+      "Por cómo me haces vibrar.",
+      "Porque eres la luz de mi vida.",
+      "Porque me encanta nuestra conexión.",
+      "Porque me haces sentir que el tiempo vuela contigo.",
+      "Por tu manera de ver la vida.",
+      "Porque me encanta que seas mi confidente.",
+      "Por la seguridad que me transmites.",
+      "Porque eres mi sueño hecho realidad.",
+      "Por los recuerdos que estamos construyendo.",
+      "Porque me encanta que seas tan detallista.",
+      "Porque me haces sentir en casa.",
+      "Porque eres mi gran amor.",
+      "Porque me encanta cómo nos proyectamos a futuro.",
+      "Porque eres mi complemento perfecto.",
+      "Porque me encanta que me entiendas tanto.",
+      "Porque eres lo más bonito que me ha pasado.",
+      "Porque me haces inmensamente feliz.",
+      "Porque te amo más de lo que las palabras pueden explicar."
+    ];
+
+    const container = document.getElementById('reasons');
+    reasonsList.forEach((reason, index) => {
+      const box = document.createElement('div');
+      box.className = 'reason-box';
+      box.innerHTML = `<span class="number">${index + 1}.</span> <p class="reason-text">${reason}</p>`;
+      container.appendChild(box);
+    });
+  </script>
+</body>
+</html>

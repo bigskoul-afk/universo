@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestra Línea del Tiempo 💫</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@200;400;600&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #020206;
+      color: #f0faff;
+      font-family: 'Montserrat', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* --- TU IMAGEN DE FONDO --- */
+    .background-fixed {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -3;
+      background: url('fondo2.jpg') no-repeat center center;
+      background-size: cover;
+      filter: brightness(0.4);
+    }
+
+    .nebula-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, rgba(0, 15, 40, 0.5), rgba(0, 0, 0, 0.9));
+      z-index: -2;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2rem, 6vw, 3rem);
+      letter-spacing: 8px;
+      text-transform: uppercase;
+      color: #99e6ff;
+      margin: 0;
+      filter: drop-shadow(0 0 15px rgba(0, 180, 255, 0.4));
+    }
+
+    /* --- LÍNEA DEL TIEMPO --- */
+    .timeline {
+      position: relative;
+      max-width: 800px;
+      margin: 50px auto 150px;
+      padding: 0 20px;
+    }
+
+    /* La línea vertical central */
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      width: 2px;
+      height: 100%;
+      background: linear-gradient(to bottom, transparent, #00d4ff, #4466ff, transparent);
+      transform: translateX(-50%);
+    }
+
+    .moment-container {
+      position: relative;
+      width: 100%;
+      margin-bottom: 50px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .moment-card {
+      width: 80%;
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      transition: 0.4s;
+      position: relative;
+    }
+
+    .moment-card:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: #00d4ff;
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+    }
+
+    .moment-number {
+      font-family: 'Cinzel', serif;
+      color: #00d4ff;
+      font-size: 0.8rem;
+      letter-spacing: 3px;
+      margin-bottom: 10px;
+    }
+
+    .moment-card h2 {
+      font-size: 1.3rem;
+      margin: 10px 0;
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .moment-card p {
+      font-weight: 200;
+      line-height: 1.6;
+      font-size: 0.95rem;
+      color: rgba(240, 250, 255, 0.8);
+    }
+
+    .back-home {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: white;
+      padding: 12px 30px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      transition: 0.3s;
+      z-index: 100;
+    }
+
+    .back-home:hover {
+      background: white;
+      color: black;
+      box-shadow: 0 0 20px white;
+    }
+
+    @media (max-width: 600px) {
+      .moment-card { width: 100%; }
+      .timeline::before { left: 10px; }
+      .moment-container { justify-content: flex-start; padding-left: 30px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="background-fixed"></div>
+  <div class="nebula-overlay"></div>
+
+  <header>
+    <h1>Momentos de Nuestra Luz</h1>
+    <p style="opacity: 0.6; font-weight: 200; letter-spacing: 2px;">El viaje que nos trajo hasta aquí</p>
+  </header>
+
+  <div class="timeline">
+
+    <div class="moment-container">
+      <div class="moment-card">
+        <div class="moment-number">Momento I</div>
+        <h2>El Origen</h2>
+        <p>Aquel marzo de 2025 donde decidí hablarte. Fue la mejor decisión de mi vida; desde ese instante, no ha pasado ni un solo día en el que no estés en mis pensamientos.</p>
+      </div>
+    </div>
+
+    <div class="moment-container">
+      <div class="moment-card">
+        <div class="moment-number">Momento II</div>
+        <h2>Sintonía</h2>
+        <p>Cuando descubrimos todo lo que teníamos en común. Fue como encontrar un reflejo de mi alma en la tuya.</p>
+      </div>
+    </div>
+
+    <div class="moment-container">
+      <div class="moment-card">
+        <div class="moment-number">Momento III</div>
+        <h2>La Revelación</h2>
+        <p>El instante en que mi corazón finalmente lo entendió: eras, sin ninguna duda, mi alma gemela.</p>
+      </div>
+    </div>
+
+    <div class="moment-container">
+      <div class="moment-card">
+        <div class="moment-number">Momento IV</div>
+        <h2>Atracción Pura</h2>
+        <p>Esa sensación de sentirme tan atraído por ti, por tu belleza física, pero sobre todo por esa manera de ser que me cautivó por completo.</p>
+      </div>
+    </div>
+
+    <div class="moment-container">
+      <div class="moment-card">
+        <div class="moment-number">Momento V</div>
+        <h2>El Silencio</h2>
+        <p>Cuando dejamos de hablar. Aunque dolió, hoy entiendo que ese espacio nos ayudó a crecer y a convertirnos en la pareja sólida que somos hoy.</p>
+      </div>
+    </div>
+
+    <div class="moment-container">
+      <div class="moment-card">
+        <div class="moment-number">Momento VI</div>
+        <h2>El Encuentro</h2>
+        <p>Nuestra primera vez frente a frente. Los nervios me invadían, pero verte fue como ver el universo por primera vez.</p>
+      </div>
+    </div>
+
+    <div class="moment-container">
+      <div class="moment-card">
+        <div class="moment-number">Momento VII</div>
+        <h2>La Propuesta</h2>
+        <p>Cuando decidí dar el paso y me organicé para pedirte que fueras mi novia. Fue el inicio oficial de nuestra aventura.</p>
+      </div>
+    </div>
+
+    <div class="moment-container">
+      <div class="moment-card">
+        <div class="moment-number">Momento VIII</div>
+        <h2>Calidez</h2>
+        <p>Aquella vez que nos dejaron dormir juntos en tu casa. Sentí una alegría inmensa al tenerte tan cerca y compartir ese refugio.</p>
+      </div>
+    </div>
+
+    <div class="moment-container">
+      <div class="moment-card">
+        <div class="moment-number">Momento IX</div>
+        <h2>San Valentín</h2>
+        <p>Pasar el 13 y 14 de febrero juntos. Días llenos de amor que confirmaron que quiero celebrar cada fecha a tu lado.</p>
+      </div>
+    </div>
+
+    <div class="moment-container">
+      <div class="moment-card">
+        <div class="moment-number">Momento X</div>
+        <h2>El Presente Eterno</h2>
+        <p>Hoy, a pesar de todo, sigues haciéndome la persona más feliz del mundo cada segundo que pasa.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <a href="index.html" class="back-home">VOLVER AL INICIO</a>
+
+</body>
+</html>

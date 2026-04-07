@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuerdos Eternos 💫</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@200;400;600&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #020206;
+      color: #f0faff;
+      font-family: 'Montserrat', sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* --- IMAGEN DE FONDO (fondo.jpg) --- */
+    .background-fixed {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -3;
+      background: url('fondo3.jpg') no-repeat center center;
+      background-size: cover;
+      filter: brightness(0.4) blur(1px);
+    }
+
+    .nebula-fade {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, rgba(0, 10, 30, 0.6), rgba(0, 0, 0, 0.9));
+      z-index: -2;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 40px;
+    }
+
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      letter-spacing: 8px;
+      text-transform: uppercase;
+      background: linear-gradient(to right, #fff, #99e6ff, #fff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin: 0;
+      filter: drop-shadow(0 0 10px rgba(153, 230, 255, 0.3));
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto 120px;
+      padding: 20px;
+    }
+
+    .memory-item {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+      padding: 15px;
+      text-align: center;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .memory-item:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(153, 230, 255, 0.5);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .memory-photo {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 18px;
+      margin-bottom: 20px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .date {
+      font-size: 0.75rem;
+      letter-spacing: 3px;
+      color: #00d4ff;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .description {
+      font-weight: 200;
+      line-height: 1.5;
+      font-size: 0.9rem;
+      padding: 0 10px 10px;
+      margin: 0;
+    }
+
+    .back-home {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: white;
+      padding: 12px 30px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      transition: 0.3s;
+      z-index: 100;
+      text-transform: uppercase;
+    }
+
+    .back-home:hover {
+      background: white;
+      color: black;
+      box-shadow: 0 0 25px white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="background-fixed"></div>
+  <div class="nebula-fade"></div>
+
+  <header>
+    <h1>Constelación de Recuerdos</h1>
+    <p style="opacity: 0.6; letter-spacing: 2px; font-weight: 200; margin-top: 10px;">Historias grabadas en el tiempo</p>
+  </header>
+
+  <div class="gallery-grid">
+    
+    <div class="memory-item">
+      <img src="foto1.jpeg" alt="Octubre" class="memory-photo">
+      <div class="date">Octubre 2025</div>
+      <p class="description">Aquella primera vez que nuestras miradas dijeron más que mil palabras y nuestros sentimientos se unieron finalmente.</p>
+    </div>
+
+    <div class="memory-item">
+      <img src="foto2.jpeg" alt="Noviembre" class="memory-photo">
+      <div class="date">Noviembre 2025</div>
+      <p class="description">La mejor decisión de mi vida: dar el paso para ser tu novio y empezar esta historia juntos.</p>
+    </div>
+
+    <div class="memory-item">
+      <img src="foto3.jpeg" alt="Diciembre" class="memory-photo">
+      <div class="date">Diciembre 2025</div>
+      <p class="description">Esa ida al cine inolvidable, cumpliendo sueños al lado de la persona más especial del mundo.</p>
+    </div>
+
+    <div class="memory-item">
+      <img src="foto4.jpeg" alt="Enero" class="memory-photo">
+      <div class="date">Enero 2026</div>
+      <p class="description">Ese día que tanto soñamos, disfrutando de estar juntos más tiempo del que acostumbrábamos.</p>
+    </div>
+
+    <div class="memory-item">
+      <img src="foto5.jpeg" alt="Enero Belleza" class="memory-photo">
+      <div class="date">Enero 2026</div>
+      <p class="description">Uno de tantos días hermosos compartiendo lo simple: durmiendo, comiendo y simplemente siendo nosotros mismos. La paz total.</p>
+    </div>
+
+    <div class="memory-item">
+      <img src="foto6.jfif" alt="Febrero 14" class="memory-photo">
+      <div class="date">Febrero 2026</div>
+      <p class="description">Nuestro primer 14 de febrero juntos. El primero de muchísimos más que el destino tiene guardados para nosotros. ❤️</p>
+    </div>
+
+  </div>
+
+  <a href="index.html" class="back-home">VOLVER AL CENTRO DEL UNIVERSO</a>
+
+</body>
+</html>
